@@ -1,15 +1,15 @@
 {
- "acute_load": null,
- "chronic_load": null,
- "date": "2026-12-02",
+ "acute_load": 0,
+ "chronic_load": 137,
+ "date": "2026-12-03",
  "hrv_baseline": {
   "balancedLow": 52,
   "balancedUpper": 77,
   "lowUpper": 47,
   "markerValue": 0.48999023
  },
- "optimal_max": null,
- "optimal_min": null,
- "status_feedback": null,
+ "optimal_max": 205.5,
+ "optimal_min": 109.60000000000001,
+ "status_feedback": "DETRAINING",
  "vo2max": null
 }
