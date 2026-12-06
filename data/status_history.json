@@ -562,5 +562,11 @@
   "chronic_load": 137,
   "date": "2026-12-05",
   "vo2max": null
+ },
+ {
+  "acute_load": 0,
+  "chronic_load": 137,
+  "date": "2026-12-06",
+  "vo2max": null
  }
 ]
