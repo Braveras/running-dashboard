@@ -4549,9 +4549,9 @@
  },
  {
   "bb_charged": 70,
-  "bb_drained": 15,
+  "bb_drained": 64,
   "bb_high": 89,
-  "bb_last": 89,
+  "bb_last": 40,
   "bb_low": 20,
   "bedtime": 3.43,
   "date": "2026-12-08",
@@ -4563,5 +4563,21 @@
   "sleep_hours": 6.08,
   "sleep_score": 56,
   "sleep_stress": 11.0
+ },
+ {
+  "bb_charged": 0,
+  "bb_drained": 1,
+  "bb_high": 21,
+  "bb_last": 20,
+  "bb_low": 20,
+  "date": "2026-12-09"
+ },
+ {
+  "bb_charged": null,
+  "bb_drained": null,
+  "bb_high": null,
+  "bb_last": null,
+  "bb_low": null,
+  "date": "2026-12-10"
  }
 ]
