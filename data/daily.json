@@ -4693,9 +4693,9 @@
  },
  {
   "bb_charged": 42,
-  "bb_drained": 6,
+  "bb_drained": 42,
   "bb_high": 47,
-  "bb_last": 47,
+  "bb_last": 11,
   "bb_low": 5,
   "bedtime": 6.82,
   "date": "2026-12-17",
@@ -4707,5 +4707,22 @@
   "sleep_hours": 5.43,
   "sleep_score": 64,
   "sleep_stress": 17.0
+ },
+ {
+  "bb_charged": 62,
+  "bb_drained": 9,
+  "bb_high": 65,
+  "bb_last": 63,
+  "bb_low": 5,
+  "bedtime": 6.52,
+  "date": "2026-12-18",
+  "deep_pct": 13.5,
+  "hrv": 65,
+  "hrv_status": "BALANCED",
+  "party": false,
+  "rem_pct": 5.0,
+  "sleep_hours": 4.7,
+  "sleep_score": 41,
+  "sleep_stress": 25.0
  }
 ]
