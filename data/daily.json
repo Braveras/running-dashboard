@@ -4726,10 +4726,10 @@
   "sleep_stress": 25.0
  },
  {
-  "bb_charged": 50,
-  "bb_drained": 3,
+  "bb_charged": 53,
+  "bb_drained": 38,
   "bb_high": 54,
-  "bb_last": 52,
+  "bb_last": 20,
   "bb_low": 5,
   "bedtime": 6.65,
   "date": "2026-12-19",
@@ -4741,5 +4741,13 @@
   "sleep_hours": 5.58,
   "sleep_score": 57,
   "sleep_stress": 14.0
+ },
+ {
+  "bb_charged": null,
+  "bb_drained": null,
+  "bb_high": null,
+  "bb_last": null,
+  "bb_low": null,
+  "date": "2026-12-20"
  }
 ]
