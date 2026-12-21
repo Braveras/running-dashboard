@@ -4749,5 +4749,13 @@
   "bb_last": null,
   "bb_low": null,
   "date": "2026-12-20"
+ },
+ {
+  "bb_charged": null,
+  "bb_drained": null,
+  "bb_high": null,
+  "bb_last": null,
+  "bb_low": null,
+  "date": "2026-12-21"
  }
 ]
