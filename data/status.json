@@ -1,12 +1,12 @@
 {
  "acute_load": 0,
  "chronic_load": 137,
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "hrv_baseline": {
   "balancedLow": 50,
-  "balancedUpper": 78,
+  "balancedUpper": 77,
   "lowUpper": 45,
-  "markerValue": 0.30355835
+  "markerValue": 0.2685089
  },
  "optimal_max": 205.5,
  "optimal_min": 109.60000000000001,
